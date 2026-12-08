@@ -1,0 +1,199 @@
+
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Levemente | Seu espaço de cuidado</title>
+  <link rel="stylesheet" href="css/dashboard.css">
+  <script src="js/dashboard.js" defer></script>
+</head>
+<body>
+
+  <header class="topo">
+    <div class="logo">💜 Levemente</div>
+    <nav>
+      <a href="#inicio">Início</a>
+      <a href="#cantinho">Meu cantinho</a>
+      <a href="#atividades">Atividades</a>
+      <a href="#diario">Diário</a>
+    </nav>
+    <a class="sair" href="telainicial.html">Sair</a>
+  </header>
+
+  <main>
+    <section class="boas-vindas" id="inicio">
+      <div>
+        <p class="pequeno">UM MOMENTO PARA VOCÊ</p>
+        <h1>Olá! Que bom ter você aqui. 💜</h1>
+        <p>Respire fundo. Você não precisa resolver tudo hoje.</p>
+      </div>
+      <div class="desenho">🌷</div>
+    </section>
+
+    <section class="frase-card">
+      <span>✨ Uma mensagem para você</span>
+      <h2 id="frase">Você é importante, e seus sentimentos também.</h2>
+      <button id="novaFrase">Nova mensagem</button>
+    </section>
+
+    <section class="secao" id="cantinho">
+      <div class="titulo-secao">
+        <span>📸</span>
+        <div>
+          <h2>Meu cantinho feliz</h2>
+          <p>Guarde aqui uma lembrança que faz você sorrir.</p>
+        </div>
+      </div>
+
+      <div class="foto-area">
+        <div class="foto-preview" id="fotoVazia">
+          <span>🌈</span>
+          <p>Sua lembrança aparecerá aqui</p>
+        </div>
+
+        <img id="fotoPreview" class="foto-preview imagem-escondida"
+             alt="Sua foto escolhida">
+
+        <input type="file" id="fotoInput" accept="image/*" hidden>
+
+        <div class="botoes-foto">
+          <button class="botao-principal" id="escolherFoto">
+            Escolher foto da galeria
+          </button>
+          <button class="botao-remover imagem-escondida" id="removerFoto">
+            Remover foto
+          </button>
+        </div>
+        <small>Escolha uma imagem do seu dispositivo. Limite: 5 MB.</small>
+        <p id="avisoFoto" class="aviso"></p>
+      </div>
+    </section>
+
+    <section class="secao" id="atividades">
+      <div class="titulo-secao">
+        <span>🌻</span>
+        <div>
+          <h2>Cuide de você</h2>
+          <p>Pequenas pausas também fazem diferença.</p>
+        </div>
+      </div>
+
+      <div class="grade">
+        <article class="atividade">
+          <span>🎧</span>
+          <h3>Minha música</h3>
+          <p>Escolha uma música que te faça bem.</p>
+          <input type="file" id="musicaInput" accept="audio/*">
+          <audio id="playerMusica" controls></audio>
+        </article>
+
+        <article class="atividade">
+          <span>🌬️</span>
+          <h3>Respiração guiada</h3>
+          <p id="instrucaoRespiracao">Prepare-se para respirar com calma.</p>
+          <div class="circulo-respiracao" id="circuloRespiracao">
+            Respire
+          </div>
+          <button class="botao-principal" id="iniciarRespiracao">
+            Começar
+          </button>
+        </article>
+
+        <article class="atividade">
+          <span>🌿</span>
+          <h3>Momento relaxante</h3>
+          <p>Faça uma pausa e assista a algo tranquilo.</p>
+          <a class="botao-principal link-botao"
+             href="https://www.youtube.com/results?search_query=video+relaxante+natureza"
+             target="_blank" rel="noopener noreferrer">
+            Assistir vídeos
+          </a>
+        </article>
+      </div>
+    </section>
+
+    <section class="secao">
+      <div class="titulo-secao">
+        <span>📚</span>
+        <div>
+          <h2>Minha rotina escolar</h2>
+          <p>Um exemplo de organização da semana.</p>
+        </div>
+      </div>
+
+      <div class="tabela-container">
+        <table>
+          <thead>
+            <tr>
+              <th>Horário</th>
+              <th>Segunda</th>
+              <th>Terça</th>
+              <th>Quarta</th>
+              <th>Quinta</th>
+              <th>Sexta</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>07:00</td>
+              <td>Português</td>
+              <td>Matemática</td>
+              <td>História</td>
+              <td>Ciências</td>
+              <td>Artes</td>
+            </tr>
+            <tr>
+              <td>08:00</td>
+              <td>Matemática</td>
+              <td>Português</td>
+              <td>Geografia</td>
+              <td>Inglês</td>
+              <td>Educação Física</td>
+            </tr>
+            <tr>
+              <td>09:00</td>
+              <td>Ciências</td>
+              <td>História</td>
+              <td>Português</td>
+              <td>Matemática</td>
+              <td>Geografia</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="secao" id="diario">
+      <div class="titulo-secao">
+        <span>💌</span>
+        <div>
+          <h2>Meu diário emocional</h2>
+          <p>Escreva como você está se sentindo hoje.</p>
+        </div>
+      </div>
+
+      <textarea id="textoDiario"
+        placeholder="Como foi seu dia? O que você está sentindo?"></textarea>
+      <button class="botao-principal" id="salvarDiario">
+        Guardar neste dispositivo
+      </button>
+      <p id="avisoDiario" class="aviso"></p>
+    </section>
+
+    <section class="apoio">
+      <span>💜</span>
+      <h2>Você não precisa passar por tudo sozinho.</h2>
+      <p>Se algo estiver difícil, procure alguém de confiança ou converse com a equipe de apoio da sua escola.</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>Levemente 💜 — Um espaço de acolhimento e cuidado.</p>
+    <p>Ceti Elon Machado Moita. Gestão que acolhe</p>
+
+  </footer>
+
+</body>
+</html>
